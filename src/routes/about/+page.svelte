@@ -56,13 +56,6 @@
             logo: "/logo-nondualize.svg"
           },
           {
-            name: "Communize",
-            tagline: "Belonging",
-            description: "Building community and creating commons at every scale—from inner integration to planetary stewardship.",
-            url: "https://communize.org",
-            logo: "/logo-communize.svg"
-          },
-          {
             name: "Global Governance Frameworks",
             tagline: "Systemizing",
             description: "Designing governance frameworks for planetary coordination and collective action on global challenges.",
@@ -194,6 +187,18 @@
     ? 'about spiralize, spiral dynamics education, clare w graves, don beck, tier 2 thinking, developmental psychology, systems thinking'
     : 'om spiralize, spiral dynamics utbildning, clare w graves, don beck, nivå 2 tänkande, utvecklingspsykologi, systemtänkande';
 </script>
+
+<!--
+
+          {
+            name: "Communize",
+            tagline: "Belonging",
+            description: "Building community and creating commons at every scale—from inner integration to planetary stewardship.",
+            url: "https://communize.org",
+            logo: "/logo-communize.svg"
+          },
+
+ -->
 
 <SEO 
   {title}
