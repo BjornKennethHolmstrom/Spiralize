@@ -4,6 +4,10 @@ import { promises as fs } from 'fs';
 import path from 'path';
 
 export default defineConfig({
+  server: {
+      port: 5173,
+      strictPort: true
+  },
   plugins: [
     sveltekit(),
     {
