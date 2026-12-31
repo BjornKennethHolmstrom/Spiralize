@@ -137,7 +137,7 @@
             name: "Communize",
             tagline: "Tillhörighet",
             description: "Bygga gemenskap och skapa allmänningar på varje nivå—från inre integration till planetärt förvaltarskap.",
-            url: "https://communize.org",
+            url: "https://globalgovernanceframeworks.github.io/Communize/",
             logo: "/logo-communize.svg"
           },
           {
@@ -194,7 +194,7 @@
             name: "Communize",
             tagline: "Belonging",
             description: "Building community and creating commons at every scale—from inner integration to planetary stewardship.",
-            url: "https://communize.org",
+            url: "https://globalgovernanceframeworks.github.io/Communize/",
             logo: "/logo-communize.svg"
           },
 

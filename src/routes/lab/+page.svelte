@@ -29,7 +29,13 @@
 <div class="min-h-screen bg-gray-50 py-10 px-4 text-gray-900">
   <div class="max-w-5xl mx-auto space-y-8">
     <header class="rounded-2xl bg-white p-6 sm:p-10 shadow-sm border border-gray-200">
-      <a href={`${base}/`} class="text-purple-700 text-sm hover:underline">Spiralize</a>
+      <nav aria-label={$language === 'sv' ? 'Relaterade sidor' : 'Related pages'} class="flex flex-wrap gap-x-4 gap-y-2 text-sm font-medium text-purple-700">
+        <a href={`${base}/`} class="underline hover:text-purple-900">Spiralize</a>
+        <a href={`${base}/paradox`} class="underline hover:text-purple-900">{$language === 'sv' ? 'Paradoxverkstaden' : 'Paradox Playground'}</a>
+        <a href={`${base}/distinction`} class="underline hover:text-purple-900">
+          {$language === 'sv' ? 'Distinktionslabbet' : 'Distinction Lab'}
+        </a>
+      </nav>
       <h1 class="text-4xl font-bold mt-4">{t.title}</h1>
       <p class="text-xl text-gray-700 mt-3">{t.subtitle}</p>
       <p class="text-sm text-gray-600 mt-5 max-w-3xl">{t.notice}</p>

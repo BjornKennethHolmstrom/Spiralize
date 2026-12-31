@@ -75,12 +75,12 @@
         </a>
         <span class="text-gray-600">•</span>
         <a 
-          href="https://communize.org" 
+          href="https://globalgovernanceframeworks.github.io/Communize/" 
           class="text-gray-400 hover:text-white transition-colors"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Communize.org
+          Communize
         </a>
         <span class="text-gray-600">•</span>
         <a 
